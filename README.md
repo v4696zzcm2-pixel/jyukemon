@@ -1,1 +1,1 @@
-![ジュケモン](banner.png)
+![ジュケモン](banner.png（見出し）.png)
